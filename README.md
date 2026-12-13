@@ -159,7 +159,7 @@ After expansion:
 | Point Selection | Click toggles point selection | Passed |
 | Press G | Blue best-fit circle appears | Passed |
 | Press C | Selected points and fitted circle are cleared | Passed |
-| Edge Cases | Zero radius, boundary circles and invalid point sets | Pending further verification |
+| Edge Cases | Zero radius, boundary circles and invalid point sets | Passed |
 
 ## Folder Structure
 
